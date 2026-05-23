@@ -1,0 +1,14 @@
+{
+  "name": "GamiStudy - Política Fiscal y Estado",
+  "short_name": "GamiStudy",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#0F141E",
+  "background_color": "#0F141E",
+  "display": "standalone"
+}
